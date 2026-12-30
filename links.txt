@@ -1,0 +1,25 @@
+# bank | doc_type | url      (lines starting with # are ignored)
+#
+# doc_type is one of:
+#   ucret_tarifesi                fee schedule page (HTML)
+#   bireysel_musteri_sozlesmesi   retail customer agreement (PDF)
+#   kredi_karti_sozlesmesi        credit card agreement (PDF)
+#   tuketici_kredisi_sozlesmesi   consumer loan agreement (PDF)
+#   tuketici_kredisi_bilgi_formu  consumer loan pre-contract information form (PDF)
+#   diger                         other (PDF)
+#   sozlesme_sayfasi              listing page with links to many PDFs
+
+yapikredi | ucret_tarifesi | https://www.yapikredi.com.tr/bireysel-bankacilik/hesaplama-araclari/urun-ve-hizmet-ucretleri
+yapikredi | sozlesme_sayfasi | https://www.yapikredi.com.tr/bireysel-bankacilik/sozlesmeler-ve-formlar
+garanti | ucret_tarifesi | https://www.garantibbva.com.tr/urun-ve-hizmet-ucretleri
+garanti | sozlesme_sayfasi | https://www.garantibbva.com.tr/sozlesmeler-ve-formlar
+isbank | ucret_tarifesi | https://www.isbank.com.tr/urun-ve-hizmet-ucretleri
+isbank | sozlesme_sayfasi | https://www.isbank.com.tr/sozlesme-ve-formlar
+akbank | ucret_tarifesi | https://www.akbank.com/urun-ve-hizmet-ucretleri
+akbank | sozlesme_sayfasi | https://www.akbank.com/sozlesmeler
+
+# Added by hand; these override what is matched on the listing page
+# Loan form that belongs to Akbank's loan agreement of the same date (12.04.2025)
+akbank | tuketici_kredisi_bilgi_formu | https://www.akbank.com/Documents/Sozlesmeler/sube-ihtiyac-kredisi-bilgi-talep-formu.pdf
+# Credit card pre-contract information form (22.10.2026)
+akbank | diger | https://www.akbank.com/Documents/Bilgi-Talep-Formlari/Kredi%20Kart%C4%B1%20S%C3%B6zle%C5%9Fme%20%C3%96ncesi%20Bilgi%20Formu-22.10.2026.pdf

@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Bank documents are copyrighted; sources are listed in data/sources.csv
+data/raw/
+
+# Chunks built from the bank documents (rebuild with ingest.py)
+data/processed/
+
+# Answer key review sheet: contains long excerpts from the documents
+data/eval/review.md
+
+# Embedding indexes (rebuild with embed_index.py)
+data/index/
+
+# API keys
+.env
+
+# macOS / IDE / tools
+.DS_Store
+.idea/
+.vscode/
+.claude/

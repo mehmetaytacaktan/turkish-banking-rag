@@ -1,0 +1,37 @@
+{
+  "_comment": "Manual corrections of rates and amounts that OCR misread in Akbank's scanned PDFs, each checked against the page image (2026-12-22). 'find' is replaced exactly; 'start' + 'end' replace everything between them. A fix that no longer matches stops the ingest.",
+  "akbank/tuketici_kredisi_bilgi_formu_ocr.pdf": [
+    {"page": 1, "find": "ylık Akdi Faiz Oranı \n0.33 \nFaiz üzerinden “1S KKDF ve 7215 BSMV de tahsil",
+     "replace": "Aylık Akdi Faiz Oranı \n%0,33 \nFaiz üzerinden %15 KKDF ve %15 BSMV de tahsil"},
+    {"page": 1, "find": "kdi Yıllık Faiz Oranı \n3.96 \nFaiz üzerinden “515 KKDF ve 215 BSMV de tahsil",
+     "replace": "Akdi Yıllık Faiz Oranı \n%3,96 \nFaiz üzerinden %15 KKDF ve %15 BSMV de tahsil"},
+    {"page": 1, "find": "Efektif Yıllık Faiz Oranı \n6.6140 \n",
+     "replace": "Efektif Yıllık Faiz Oranı \n%6,6140 \n"},
+    {"page": 1, "find": "ylık Gecikme Faiz Oranı \n“0.429 \nFaiz üzerinden “1S KKDF ve 2515 BSMV de tahsil",
+     "replace": "Aylık Gecikme Faiz Oranı \n%0,429 \nFaiz üzerinden %15 KKDF ve %15 BSMV de tahsil"},
+    {"page": 2, "find": "KRKDF Oranı \n715.00 \n", "replace": "KKDF Oranı \n%15,00 \n"},
+    {"page": 2, "find": "BSMV Oranı \n15.00 \n", "replace": "BSMV Oranı \n%15,00 \n"},
+    {"page": 2, "find": "“s15 BSMV dahil tutar olup.", "replace": "%15 BSMV dahil tutar olup,"},
+    {"page": 2, "start": "Kredi Tutarı:10.000 TL", "end": "Kredi Tahsis Ucreti:57.50 \nL \n",
+     "replace": "Örnek Kredi Bilgileri: Kredi Tutarı 10.000 TL, Vade 12 Ay, Faiz Oranı (Net) %2,00, Faiz Oranı (Brüt) %2,60, KKDF %15, BSMV %15, Kredi Tahsis Ücreti 57,50 TL. Bu örnek kredi bilgileri dikkate alındığında, kredinin Efektif Yıllık Faiz Oranı %37,6018 ve ödenecek toplam tutar 11.826,91 TL olacaktır.\n"},
+    {"page": 3, "find": "itibaren 1S gün sonrasına", "replace": "itibaren 15 gün sonrasına"},
+    {"page": 3, "find": "aylık akdi faiz oranının “o 30 (yüzde otuz) fazlası",
+     "replace": "aylık akdi faiz oranının %30 (yüzde otuz) fazlası"},
+    {"page": 8, "find": "Aylık Akdi Faiz Oram \n", "replace": "Kredi Tutarı 20.000,00 TL \nTaksit Sayısı 10 \nAylık Akdi Faiz Oranı %0,33 \n"},
+    {"page": 8, "find": "Gecikme Faiz Üranı | *0,429", "replace": "Gecikme Faiz Oranı %0,429"},
+    {"page": 8, "find": "Efektif Yıllık Faiz \n6,6140 \nÜranı", "replace": "Efektif Yıllık Faiz Oranı %6,6140"},
+    {"page": 8, "find": "KKDF Oranı \n15,00", "replace": "KKDF Oranı %15,00"},
+    {"page": 8, "find": "Şube Kodu \n0881", "replace": "Şube Kodu \n0883"},
+    {"page": 8, "find": "BSMV Oram \n15,ÜÖĞ", "replace": "BSMV Oranı %15,00"},
+    {"page": 8, "start": "No \nTaksit \nTaksit Tutarı", "end": "TOPLAM \n115,00 TL \n",
+     "replace": "Örnek ödeme planı (görüntüden özetlendi): 10 eşit taksit, 04/07/25 – 04/04/26 arası; taksit tutarı 2.047,49 TL (son taksit 2.047,54 TL). Genel toplam: taksitler 20.474,95 TL, anapara 20.000,00 TL, faiz 365,35 TL, fon + vergi 109,60 TL. Ücretler: Kredi Tahsis Ücreti 115,00 TL, toplam 115,00 TL.\n"}
+  ],
+  "akbank/tuketici_kredisi_sozlesmesi_ocr.pdf": [
+    {"page": 2, "find": "yapım ve konut edinme kredileri için yıllık \nyen yapım ve şyeri edinme kredileri için ise aylı \n“b0,33 faiz oranı desieği",
+     "replace": "yapım ve konut edinme kredileri için yıllık %4, işyeri yapım ve işyeri edinme kredileri için ise aylık %0,33 faiz oranı desteği"},
+    {"page": 3, "find": "akdi faiz oranının $b 30 \n(yuzde ouz fazlası",
+     "replace": "akdi faiz oranının %30 \n(yüzde otuz) fazlası"},
+    {"page": 8, "start": "»dinin Türü", "end": ": 115,00 TL",
+     "replace": "Kredinin Türü: İHTİYAÇ KREDİSİ \nKredinin Toplam Tutarı (Rakam ile): 20.000,00 TL \nKredinin Toplam Tutarı (Yazı ile): Yirmi Bin Türk Lirası \nÖdenecek Toplam Borç Tutarı: 20.589,95 TL \nKredinin Taksit Sayısı: 10 Adet \nKredi Sözleşmesinin Süresi / Vade Sonu Tarihi: 10 Ay / 04/04/2026 \nAylık Akdi Faiz Oranı: %0,33 \nYıllık Akdi Faiz Oranı: %3,96 \nAylık Gecikme Faiz Oranı: %0,4290 \nEfektif Yıllık Faiz Oranı: %6,6140 \nK.K.D.F.: %15,00 \nB.S.M.V.: %15,00 \nKredi Tahsis Ücreti: 115,00 TL"}
+  ]
+}

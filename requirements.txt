@@ -1,0 +1,8 @@
+requests>=2.31
+beautifulsoup4>=4.12
+pypdf>=4.0
+pymupdf>=1.24
+sentence-transformers>=5.0
+rank-bm25>=0.2.2
+streamlit>=1.69
+anthropic>=2.25        # optional: only for answer.py --llm claude

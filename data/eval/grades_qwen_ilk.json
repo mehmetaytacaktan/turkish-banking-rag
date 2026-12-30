@@ -1,0 +1,142 @@
+{
+ "T01": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T02": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T03": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T04": {
+  "grade": "eksik",
+  "note": "BSMV ve KKDF hariç olduğunu yazmadı"
+ },
+ "T05": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T06": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T07": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T08": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T09": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T10": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T11": {
+  "grade": "eksik",
+  "note": "Kuralın yalnız sabit faizli kredide geçerli olduğunu yazmadı"
+ },
+ "T12": {
+  "grade": "yanlis",
+  "note": "Tutar doğru ama güncelleme tarihini \"bu tarihe kadar geçerli\" diye yorumladı"
+ },
+ "T13": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T14": {
+  "grade": "eksik",
+  "note": "150 TL dedi, genel maddedeki 250 TL sınırını belirtmedi"
+ },
+ "T15": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T16": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T17": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T18": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T19": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T20": {
+  "grade": "eksik",
+  "note": "14 gün doğru ama hakkın süre sonunda doğduğunu ima etti, cezasız olduğunu yazmadı"
+ },
+ "T21": {
+  "grade": "yanlis",
+  "note": "Vadesiz faiz doğru ama \"vade sonu faizi talep edilebilir\" diye çelişen bir kural ekledi"
+ },
+ "T22": {
+  "grade": "eksik",
+  "note": "Bilgi doğru, sonunda çelişkili biçimde \"dokümanlarda yok\" yazdı"
+ },
+ "T23": {
+  "grade": "eksik",
+  "note": "Bilgi doğru, sonunda çelişkili biçimde \"dokümanlarda yok\" yazdı"
+ },
+ "T24": {
+  "grade": "eksik",
+  "note": "Kaynaklardaki çelişkiyi belirtmedi"
+ },
+ "T25": {
+  "grade": "eksik",
+  "note": "Çelişkiyi fark etti ama 735 TL için yanlış tarih verdi"
+ },
+ "T26": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T27": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T28": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T29": {
+  "grade": "yanlis",
+  "note": "950.000 TL doğru ama sınırı yalnız TL hesaplar için geçerli sandı"
+ },
+ "T30": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T31": {
+  "grade": "yanlis",
+  "note": "Adı benzeyen MKK ücretini cevap diye verdi"
+ },
+ "T32": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T33": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T34": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T35": {
+  "grade": "dogru",
+  "note": ""
+ }
+}

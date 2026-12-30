@@ -1,0 +1,142 @@
+{
+ "T01": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T02": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T03": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T04": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T05": {
+  "grade": "yanlis",
+  "note": "\"Devlet güvence altına almaz\" diye uydurdu, sonra \"dokümanlarda yok\" dedi"
+ },
+ "T06": {
+  "grade": "yanlis",
+  "note": "Zamanaşımını bulamadı, ilgisiz bir maddeyi anlattı"
+ },
+ "T07": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T08": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T09": {
+  "grade": "eksik",
+  "note": "Önce \"yok\" dedi, sonra doğru ücreti yazdı; hangi tutarın geçerli olduğunu söylemedi"
+ },
+ "T10": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T11": {
+  "grade": "yanlis",
+  "note": "Ticari kredi oranlarını ve faiz oranını (%5,65) ceza gibi sundu, BSMV açılımını uydurdu"
+ },
+ "T12": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T13": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T14": {
+  "grade": "yanlis",
+  "note": "150 TL doğru ama 250 TL sınırını tüketici olmayanlara atfetti (kaynakta tersi)"
+ },
+ "T15": {
+  "grade": "eksik",
+  "note": "30 gün içinde anapara ve faizi ödeme şartı yok"
+ },
+ "T16": {
+  "grade": "yanlis",
+  "note": "Havale ücreti yerine alakasız %1 oranını kullandı, 100 TL hesapladı"
+ },
+ "T17": {
+  "grade": "yanlis",
+  "note": "250 TL doğru ama başka transferlerin ücretlerini Visa ücreti gibi ekledi"
+ },
+ "T18": {
+  "grade": "yanlis",
+  "note": "Kredi kartı gecikme faizini (%4,78) eksi hesap faizi diye verdi"
+ },
+ "T19": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T20": {
+  "grade": "eksik",
+  "note": "14 gün doğru ama kart değil tüketici kredisi sözleşmesine dayandı"
+ },
+ "T21": {
+  "grade": "yanlis",
+  "note": "Vadesiz faiz uygulanacağını söylemedi, metni yanlış yorumladı"
+ },
+ "T22": {
+  "grade": "eksik",
+  "note": "Sigorta iptal edilirse faizin değişeceğini söylemedi"
+ },
+ "T23": {
+  "grade": "yanlis",
+  "note": "Tam tersini söyledi: \"habersiz artırabilir\""
+ },
+ "T24": {
+  "grade": "eksik",
+  "note": "İki kaynaktaki çelişkiyi gördü ama tarihlerini belirtmeden birini seçti"
+ },
+ "T25": {
+  "grade": "yanlis",
+  "note": "Ek kart yerine asıl kart ücretini verdi"
+ },
+ "T26": {
+  "grade": "yanlis",
+  "note": "Doğru ücretin yanına yurt dışı kart oranını (%10,52) yurt içi diye ekledi"
+ },
+ "T27": {
+  "grade": "yok",
+  "note": "Arama %1 komisyonu bulamadı, \"yok\" dedi"
+ },
+ "T28": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T29": {
+  "grade": "yok",
+  "note": "950.000 TL metni önündeydi, göremedi"
+ },
+ "T30": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T31": {
+  "grade": "yanlis",
+  "note": "Adı benzeyen MKK ücretini cevap diye verdi"
+ },
+ "T32": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T33": {
+  "grade": "yanlis",
+  "note": "\"Promosyon söz konusu değil\" diye uydurdu, sonra \"dokümanlarda yok\" dedi"
+ },
+ "T34": {
+  "grade": "yanlis",
+  "note": "\"Ekleyebilirsiniz\" diye uydurdu"
+ },
+ "T35": {
+  "grade": "dogru",
+  "note": ""
+ }
+}

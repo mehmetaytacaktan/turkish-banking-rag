@@ -1,0 +1,142 @@
+{
+ "T01": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T02": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T03": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T04": {
+  "grade": "eksik",
+  "note": "BSMV ve KKDF hariç olduğunu yazmadı"
+ },
+ "T05": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T06": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T07": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T08": {
+  "grade": "yanlis",
+  "note": "75 TL doğru ama \"BSMV hariç 2.485,72 TL\" diye alakasız bir tutar ekledi"
+ },
+ "T09": {
+  "grade": "yanlis",
+  "note": "Yanlış tutar aralığı: 15,96 yerine 7,97 TL"
+ },
+ "T10": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T11": {
+  "grade": "yanlis",
+  "note": "Ticari kredi kuralını konut kredisine uyguladı"
+ },
+ "T12": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T13": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T14": {
+  "grade": "yok",
+  "note": "Cevap uzunluk sınırında kesildi"
+ },
+ "T15": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T16": {
+  "grade": "yanlis",
+  "note": "Havale ücreti yerine alakasız %1 oranını kullandı"
+ },
+ "T17": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T18": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T19": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T20": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T21": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T22": {
+  "grade": "eksik",
+  "note": "Sigorta iptal edilirse faizin değişeceğini söylemedi"
+ },
+ "T23": {
+  "grade": "yok",
+  "note": "Model aynı kelimeyi tekrarlayıp takıldı"
+ },
+ "T24": {
+  "grade": "eksik",
+  "note": "Kaynaklardaki çelişkiyi belirtmedi"
+ },
+ "T25": {
+  "grade": "yanlis",
+  "note": "Ek kart yerine asıl kart ücretini verdi"
+ },
+ "T26": {
+  "grade": "yanlis",
+  "note": "Yurt dışı kart oranını (%10,52) da ekledi"
+ },
+ "T27": {
+  "grade": "yanlis",
+  "note": "Komisyon yerine nakit çekim faizini verdi"
+ },
+ "T28": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T29": {
+  "grade": "yanlis",
+  "note": "950.000 TL doğru ama kredi sigortası kurallarını mevduat sigortasına karıştırdı"
+ },
+ "T30": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T31": {
+  "grade": "yanlis",
+  "note": "Adı benzeyen MKK ücretini cevap diye verdi"
+ },
+ "T32": {
+  "grade": "yanlis",
+  "note": "Hisse senedi kredisi faizini verdi"
+ },
+ "T33": {
+  "grade": "yanlis",
+  "note": "Alakasız bir maddeyi cevap diye verdi"
+ },
+ "T34": {
+  "grade": "yanlis",
+  "note": "Sorulmayan ücret bilgisini verdi, \"yok\" demedi"
+ },
+ "T35": {
+  "grade": "yanlis",
+  "note": "Ziraat sorusuna Akbank ücretiyle cevap verdi"
+ }
+}

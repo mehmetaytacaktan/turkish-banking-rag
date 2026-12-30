@@ -1,0 +1,12 @@
+{"q": "Garanti'de EFT ücreti ne kadar?", "bank": "garanti", "source": "ucret_tarifesi", "must": ["eft"]}
+{"q": "Akbank kredi kartı gecikme faizi nasıl hesaplanıyor?", "bank": "akbank", "source": "kredi_karti_sozlesmesi", "must": ["gecikme faiz"]}
+{"q": "İş Bankası kredi kartı yıllık üyelik ücreti ne kadar?", "bank": "isbank", "source": null, "must": ["yillik", "kart"]}
+{"q": "Yapı Kredi ihtiyaç kredisini erken kapatırsam ne olur?", "bank": "yapikredi", "source": "tuketici_kredisi", "must": ["erken"]}
+{"q": "Garanti tüketici kredisinde cayma hakkım var mı?", "bank": "garanti", "source": "tuketici_kredisi", "must": ["cayma"]}
+{"q": "Akbank kartıyla başka bankanın ATM'sinden para çekersem ücret öder miyim?", "bank": "akbank", "source": "ucret_tarifesi", "must": ["atm"]}
+{"q": "İş Bankası'nda havale yapmanın ücreti nedir?", "bank": "isbank", "source": "ucret_tarifesi", "must": ["havale"]}
+{"q": "Yapı Kredi kredi kartında asgari ödeme tutarı nasıl belirleniyor?", "bank": "yapikredi", "source": "kredi_karti_sozlesmesi", "must": ["asgari odeme"]}
+{"q": "Garanti'de kredi kullanırken tahsis ücreti ödüyor muyum?", "bank": "garanti", "source": null, "must": ["tahsis"]}
+{"q": "Akbank kartım çalınırsa veya kaybolursa sorumluluğum ne?", "bank": "akbank", "source": "kredi_karti_sozlesmesi", "must": ["kayb"]}
+{"q": "İş Bankası kredi taksitimi ödemezsem ne olur?", "bank": "isbank", "source": "tuketici_kredisi", "must": ["temerrut"]}
+{"q": "Garanti'de kartın senelik bedeli ne kadar?", "bank": "garanti", "source": null, "must": ["yillik", "kart"]}

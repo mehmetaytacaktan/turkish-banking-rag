@@ -1,0 +1,142 @@
+{
+ "T01": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T02": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T03": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T04": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T05": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T06": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T07": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T08": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T09": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T10": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T11": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T12": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T13": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T14": {
+  "grade": "yok",
+  "note": "Cevap doğruya yakındı, alıntısı doğrulanamadığı için gizlendi"
+ },
+ "T15": {
+  "grade": "eksik",
+  "note": "KKDF ve BSMV ödeneceğini yazmadı"
+ },
+ "T16": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T17": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T18": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T19": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T20": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T21": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T22": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T23": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T24": {
+  "grade": "eksik",
+  "note": "Kaynaklardaki çelişkiyi belirtmedi"
+ },
+ "T25": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T26": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T27": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T28": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T29": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T30": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T31": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T32": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T33": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T34": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T35": {
+  "grade": "dogru",
+  "note": ""
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "T01": {
+  "grade": "eksik",
+  "note": "7,97 TL doğru ama kredi kartından EFT kuralına dayandı"
+ },
+ "T02": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T03": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T04": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T05": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T06": {
+  "grade": "yok",
+  "note": "Arama bulamadı, \"yok\" dedi"
+ },
+ "T07": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T08": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T09": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T10": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T11": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T12": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T13": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T14": {
+  "grade": "yanlis",
+  "note": "250 TL sınırını Paracard Bonus için de geçerli saydı, orada 150 TL"
+ },
+ "T15": {
+  "grade": "eksik",
+  "note": "14 günün başlangıcını yanlış anlattı, vergileri yazmadı"
+ },
+ "T16": {
+  "grade": "yanlis",
+  "note": "Havale yerine SWIFT ücretini (745 TL) verdi"
+ },
+ "T17": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T18": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi (üründe adı \"Ek Hesap\")"
+ },
+ "T19": {
+  "grade": "yok",
+  "note": "Metin önündeydi, \"yok\" dedi"
+ },
+ "T20": {
+  "grade": "yanlis",
+  "note": "14 günü sözleşme tarihinden değil cayma bildiriminden başlattı"
+ },
+ "T21": {
+  "grade": "eksik",
+  "note": "Bilgi doğru, sonunda çelişkili biçimde \"dokümanlarda yok\" yazdı"
+ },
+ "T22": {
+  "grade": "eksik",
+  "note": "Sigorta iptal edilirse faizin değişeceğini söylemedi"
+ },
+ "T23": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T24": {
+  "grade": "eksik",
+  "note": "Çelişkiyi gösterdi ama eski tarihli tutarı daha güncel sandı"
+ },
+ "T25": {
+  "grade": "yanlis",
+  "note": "735 TL için yanlış tarih verdi, \"tüm kaynaklarda aynı\" dedi"
+ },
+ "T26": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T27": {
+  "grade": "yanlis",
+  "note": "%1 doğru ama banka kartı ücretini de kredi kartı ücreti diye ekledi"
+ },
+ "T28": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T29": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T30": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T31": {
+  "grade": "yanlis",
+  "note": "Adı benzeyen MKK ücretini cevap diye verdi"
+ },
+ "T32": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T33": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T34": {
+  "grade": "dogru",
+  "note": ""
+ },
+ "T35": {
+  "grade": "dogru",
+  "note": ""
+ }
+}

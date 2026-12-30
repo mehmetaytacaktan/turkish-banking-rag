@@ -1,0 +1,5 @@
+[server]
+address = "localhost"          # only reachable from this computer
+
+[browser]
+gatherUsageStats = false       # do not send usage data to Streamlit
